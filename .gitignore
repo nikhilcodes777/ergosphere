@@ -1,0 +1,10 @@
+# Zig
+zig-*
+.zig-*
+
+# Nix
+result*
+*mp3
+
+# Misc
+.direnv
